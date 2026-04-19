@@ -24,8 +24,7 @@ h2 {
 
 }
 
-git config --global user.email "ahamireaja@gmail.com"
-git config --global user.name "Ahamire Aja"
+
 .image-list {
     display: flex;
     flex-wrap: wrap;
